@@ -1,0 +1,53 @@
+#########################################################################################################
+'''
+
+Problem 405: 510723. The Countdown
+Implement a generator that returns all numbers from n down to 0.
+
+Input format
+An integer n.
+
+Output format
+Numbers from n down to 0, each on a new line.
+
+Examples
+Input
+5
+Output
+5
+4
+3
+2
+1
+0
+Input
+0
+Output
+0
+Input
+10
+Output
+10
+9
+8
+7
+6
+5
+4
+3
+2
+1
+0
+
+'''
+#########################################################################################################
+
+
+def countdown(n):
+    for i in range(n, -1, -1):
+        yield i
+
+n = int(input())
+
+for num in countdown(n):
+    print(num)
